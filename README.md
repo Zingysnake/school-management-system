@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# 🎓 School Management System (MVP)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern School Management System built using **React**, **Redux Toolkit**, and **Bootstrap**.  
+This project simulates a real-world SaaS platform for managing school operations efficiently.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### 🔐 Authentication
+- Login / Register system
+- Role-based structure (School Owner concept)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📊 Dashboard
+- Overview statistics (Students, Teachers, Fees, Attendance)
+- Recent activities
+- Quick insights cards
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 👨‍🎓 Students Module
+- Add / Edit / Delete students
+- Search and sorting functionality
+- Table view with student details
 
-### `npm test`
+### 👨‍🏫 Teachers Module
+- Full CRUD operations
+- Search and management system
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 📝 Attendance Module
+- Mark daily attendance (Present / Absent / Late)
+- Track attendance records per student
+- Date-based attendance management
 
-### `npm run build`
+### 💰 Fees Module
+- Record student payments
+- Track total fees, paid amount, and remaining balance
+- Automatic status calculation (Paid / Partial / Unpaid)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 📈 Reports Module
+- School-wide analytics dashboard
+- Total students & teachers
+- Attendance rate statistics
+- Fees collected vs remaining
+- Top absent students list
+- Students with pending fees
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### ⚙️ Settings Module
+- School information configuration
+- Academic structure (grades & classes)
+- Default fees setup
+- Owner account settings
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🛠 Tech Stack
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- React.js
+- Redux Toolkit
+- React Router DOM
+- Bootstrap
+- JSON Server (Mock Backend)
+- DataTables
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📦 State Management
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The application uses Redux Toolkit slices:
 
-## Learn More
+- authSlice
+- studentsSlice
+- teachersSlice
+- attendanceSlice
+- feesSlice
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📸 Screenshots
 
-### Code Splitting
+> Add screenshots of:
+- Dashboard
+- Students page
+- Teachers page
+- Fees module
+- Reports page
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 🔮 Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Real backend with Node.js & MongoDB
+- Multi-school SaaS support
+- Student & Teacher portals
+- Payment gateway integration
+- Email/SMS notifications
+- Advanced analytics charts
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 💡 Project Goal
 
-### Advanced Configuration
+This project was built to simulate a real-world SaaS system and demonstrate skills in:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Frontend architecture
+- State management
+- CRUD systems
+- Business logic handling
+- UI/UX design for admin dashboards
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 👨‍💻 Author
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Developed by **Omar Elalfy**
