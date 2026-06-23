@@ -1,0 +1,511 @@
+{
+  "schools": [
+    {
+      "id": "1",
+      "name": "Future School"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "schoolId": 1,
+      "name": "Ahmed",
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "school_admin"
+    },
+    {
+      "schoolName": "El Jazeera Language School",
+      "ownerName": "Omar Elalfy",
+      "email": "eljazeera@gmail.com",
+      "password": "JazeeraLanguageSchool",
+      "id": "IfkDFMl24Zs"
+    },
+    {
+      "schoolName": "Modern Education School",
+      "ownerName": "Ibrahim EL Batran",
+      "email": "elbatran@modern.com",
+      "password": "OmarElalfy",
+      "id": "D9kBi63ni-E"
+    }
+  ],
+  "dashboardData": [
+    {
+      "title": "Students",
+      "subtitle": "Total Students",
+      "value": 1200,
+      "id": "GIJaG5rE3Ws"
+    },
+    {
+      "title": "Teachers",
+      "subtitle": "Total Teachers",
+      "value": 70,
+      "id": "GUB7h8_oiXM"
+    },
+    {
+      "title": "Attendance",
+      "subtitle": "Attendance Rate",
+      "value": "95%",
+      "id": "gw60vOKQVx4"
+    },
+    {
+      "title": "Revenue",
+      "subtitle": "Total Revenue",
+      "value": "50,000 EGP",
+      "id": "OwiYNfnMqog"
+    }
+  ],
+  "recentActivities": [
+    {
+      "id": "1",
+      "activity": "Student John Doe has been marked absent for the last 3 days.",
+      "timestamp": "2023-10-01T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "activity": "Teacher Jane Smith has submitted her monthly report.",
+      "timestamp": "2023-10-02T14:15:00Z"
+    },
+    {
+      "id": "3",
+      "activity": "New student registration completed for Emily Johnson.",
+      "timestamp": "2023-10-03T09:45:00Z"
+    },
+    {
+      "id": "4",
+      "activity": "School admin Ahmed updated the school profile information.",
+      "timestamp": "2023-10-04T16:20:00Z"
+    },
+    {
+      "id": "5",
+      "activity": "Teacher Michael Brown has been marked absent for the last 2 days.",
+      "timestamp": "2023-10-05T11:00:00Z"
+    },
+    {
+      "id": "6",
+      "activity": "Student Sarah Wilson has been marked absent for the last 4 days.",
+      "timestamp": "2023-10-06T13:30:00Z"
+    },
+    {
+      "id": "7",
+      "activity": "New student registration completed for David Lee.",
+      "timestamp": "2023-10-07T08:45:00Z"
+    },
+    {
+      "id": "8",
+      "activity": "School admin Ahmed updated the school profile information.",
+      "timestamp": "2023-10-08T15:20:00Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "ST001",
+      "name": "Omar Hassan",
+      "grade": "11th Grade",
+      "class": "A",
+      "parentPhone": "01012345678",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST002",
+      "name": "Youssef Ahmed",
+      "grade": "11th Grade",
+      "class": "B",
+      "parentPhone": "01123456789",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST003",
+      "name": "Mariam Mostafa",
+      "grade": "10th Grade",
+      "class": "C",
+      "parentPhone": "01234567890",
+      "status": "Pending",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST004",
+      "name": "Salma Adel",
+      "grade": "9th Grade",
+      "class": "A",
+      "parentPhone": "01512345678",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST005",
+      "name": "Karim Tarek",
+      "grade": "8th Grade",
+      "class": "B",
+      "parentPhone": "01098765432",
+      "status": "Inactive",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST006",
+      "name": "Nour Mohamed",
+      "grade": "7th Grade",
+      "class": "C",
+      "parentPhone": "01187654321",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST007",
+      "name": "Ali Mahmoud",
+      "grade": "6th Grade",
+      "class": "A",
+      "parentPhone": "01276543210",
+      "status": "Pending",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST008",
+      "name": "Farah Ibrahim",
+      "grade": "5th Grade",
+      "class": "D",
+      "parentPhone": "01598765432",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST009",
+      "name": "Ahmed Samir",
+      "grade": "4th Grade",
+      "class": "B",
+      "parentPhone": "01045678912",
+      "status": "Inactive",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST010",
+      "name": "Laila Hossam",
+      "grade": "3rd Grade",
+      "class": "C",
+      "parentPhone": "01156789123",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST011",
+      "name": "Hana Wael",
+      "grade": "2nd Grade",
+      "class": "A",
+      "parentPhone": "01267891234",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST012",
+      "name": "Ziad Khaled",
+      "grade": "1st Grade",
+      "class": "B",
+      "parentPhone": "01578912345",
+      "status": "Pending",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST013",
+      "name": "Mazen Nabil",
+      "grade": "11th Grade",
+      "class": "C",
+      "parentPhone": "01089123456",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST014",
+      "name": "Jana Adel",
+      "grade": "11th Grade",
+      "class": "A",
+      "parentPhone": "01191234567",
+      "status": "Inactive",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST015",
+      "name": "Adam Yasser",
+      "grade": "10th Grade",
+      "class": "D",
+      "parentPhone": "01202345678",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST016",
+      "name": "Nada Mostafa",
+      "grade": "9th Grade",
+      "class": "C",
+      "parentPhone": "01513456789",
+      "status": "Pending",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST017",
+      "name": "Tamer Ali",
+      "grade": "8th Grade",
+      "class": "A",
+      "parentPhone": "01024567890",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST018",
+      "name": "Malak Ibrahim",
+      "grade": "7th Grade",
+      "class": "B",
+      "parentPhone": "01135678901",
+      "status": "Inactive",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST019",
+      "name": "Khaled Hossam",
+      "grade": "6th Grade",
+      "class": "D",
+      "parentPhone": "01246789012",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "id": "ST020",
+      "name": "Rana Ahmed",
+      "grade": "5th Grade",
+      "class": "A",
+      "parentPhone": "01557890123",
+      "status": "Pending",
+      "totalFees": 15000,
+      "paidAmount": 0
+    },
+    {
+      "name": "Omar Elalfy",
+      "grade": "11th Grade",
+      "class": "A",
+      "parentPhone": "01144421744",
+      "status": "Active",
+      "totalFees": 15000,
+      "paidAmount": 0,
+      "id": "X_zb9lFqb_o"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "TC001",
+      "name": "Ahmed Mahmoud",
+      "subject": "Mathematics",
+      "phone": "01012345678",
+      "email": "ahmed.mahmoud@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC002",
+      "name": "Mona Hassan",
+      "subject": "English",
+      "phone": "01123456789",
+      "email": "mona.hassan@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC003",
+      "name": "Yasser Ali",
+      "subject": "Physics",
+      "phone": "01234567890",
+      "email": "yasser.ali@school.com",
+      "status": "Inactive"
+    },
+    {
+      "id": "TC004",
+      "name": "Nourhan Adel",
+      "subject": "Chemistry",
+      "phone": "01545678901",
+      "email": "nourhan.adel@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC005",
+      "name": "Mohamed Sameh",
+      "subject": "Biology",
+      "phone": "01056789012",
+      "email": "m.sameh@school.com",
+      "status": "Pending"
+    },
+    {
+      "id": "TC006",
+      "name": "Salma Ibrahim",
+      "subject": "Arabic",
+      "phone": "01167890123",
+      "email": "salma.ibrahim@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC007",
+      "name": "Karim Hossam",
+      "subject": "History",
+      "phone": "01278901234",
+      "email": "karim.hossam@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC008",
+      "name": "Sara Tarek",
+      "subject": "Geography",
+      "phone": "01589012345",
+      "email": "sara.tarek@school.com",
+      "status": "Inactive"
+    },
+    {
+      "id": "TC009",
+      "name": "Omar Elsayed",
+      "subject": "Computer Science",
+      "phone": "01090123456",
+      "email": "omar.elsayed@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC010",
+      "name": "Heba Mostafa",
+      "subject": "French",
+      "phone": "01101234567",
+      "email": "heba.mostafa@school.com",
+      "status": "Pending"
+    },
+    {
+      "id": "TC011",
+      "name": "Mostafa Adel",
+      "subject": "Science",
+      "phone": "01212345678",
+      "email": "mostafa.adel@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC012",
+      "name": "Eman Ahmed",
+      "subject": "Art",
+      "phone": "01523456789",
+      "email": "eman.ahmed@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC013",
+      "name": "Tarek Nabil",
+      "subject": "Music",
+      "phone": "01034567890",
+      "email": "tarek.nabil@school.com",
+      "status": "Inactive"
+    },
+    {
+      "id": "TC014",
+      "name": "Rania Samir",
+      "subject": "Economics",
+      "phone": "01145678901",
+      "email": "rania.samir@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC015",
+      "name": "Amr Ibrahim",
+      "subject": "Philosophy",
+      "phone": "01256789012",
+      "email": "amr.ibrahim@school.com",
+      "status": "Pending"
+    },
+    {
+      "id": "TC016",
+      "name": "Mai Hassan",
+      "subject": "Psychology",
+      "phone": "01567890123",
+      "email": "mai.hassan@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC017",
+      "name": "Khaled Fathy",
+      "subject": "Mathematics",
+      "phone": "01078901234",
+      "email": "khaled.fathy@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC018",
+      "name": "Nadine Wael",
+      "subject": "English",
+      "phone": "01189012345",
+      "email": "nadine.wael@school.com",
+      "status": "Inactive"
+    },
+    {
+      "id": "TC019",
+      "name": "Sherif Adel",
+      "subject": "Physics",
+      "phone": "01290123456",
+      "email": "sherif.adel@school.com",
+      "status": "Active"
+    },
+    {
+      "id": "TC020",
+      "name": "Dina Mohamed",
+      "subject": "Chemistry",
+      "phone": "01501234567",
+      "email": "dina.mohamed@school.com",
+      "status": "Pending"
+    },
+    {
+      "name": "Samar Abdelaziz",
+      "subject": "Arabic",
+      "phone": "01005292539",
+      "email": "sassom67aziz@school.com",
+      "status": "Active",
+      "id": "8dsJ0ysFXCw"
+    }
+  ],
+  "attendance": [
+    {
+      "date": "6/21/2026",
+      "records": {
+        "ST015": "Present",
+        "ST009": "Present",
+        "ST007": "Present",
+        "ST008": "Present",
+        "ST011": "Present",
+        "ST014": "Absent",
+        "ST005": "Present",
+        "ST019": "Late",
+        "ST010": "Present",
+        "ST018": "Present",
+        "ST003": "Late",
+        "ST013": "Absent",
+        "ST016": "Absent",
+        "ST006": "Present",
+        "ST001": "Present",
+        "ST020": "Late",
+        "ST004": "Late",
+        "ST017": "Late",
+        "ST002": "Present",
+        "ST012": "Present"
+      },
+      "id": "mj8KOEA_sl8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,19 @@
+.form {
+  width: 45%;
+  height: fit-content;
+  padding: 30px;
+  /* border: 0.5px #b6b6b6 solid; */
+  border-radius: 15px;
+  box-shadow: 10px 10px 15px 6px rgba(0, 0, 0, 0.17);
+  -webkit-box-shadow: 10px 10px 15px 6px rgba(0, 0, 0, 0.17);
+  background-color: white;
+}
+
+Form p
+{
+  padding-top: 20px
+}
+
+.slogan{
+  padding-bottom: 20px;
+}
