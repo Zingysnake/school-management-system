@@ -12,16 +12,15 @@ import { useEffect, useState } from "react";
 
 import "../Components/students.css";
 import AddStudentModal from "./addStudentModal";
+import EditStudentModal from "./editStudentModal";
 
 DataTable.use(DT);
 
 function Students() {
-  //Modal Variables
-  const [show, setShow] = useState(false);
-  const handleClose = () => setShow(false);
-  const handleShow = () => setShow(true);
+  const [showAdd, setShowAdd] = useState(false);
+  const [showEdit, setShowEdit] = useState(false);
+  const [selectedStudent, setSelectedStudent] = useState(null);
 
-  //Student Slice
   const dispatch = useDispatch();
   const { students } = useSelector((state) => state.students);
 
@@ -48,10 +47,13 @@ function Students() {
   };
 
   window.handleEditStudent = (id) => {
-    console.log("Edit student ID:", id);
+    const student = students.find((s) => s.id === id);
+    if (student) {
+      setSelectedStudent(student);
+      setShowEdit(true);
+    }
   };
 
-  //Datatable
   const tableOptions = {
     lengthMenu: [5, 10, 15, 20],
   };
@@ -85,10 +87,11 @@ function Students() {
       },
     },
   ];
+
   return (
     <>
       <h1 className="m-3">Students Management</h1>
-      <ActionButton title="Add Student" onClick={handleShow} />
+      <ActionButton title="Add Student" onClick={() => setShowAdd(true)} />
       <div className="students-table">
         <DataTable
           data={students}
@@ -98,7 +101,15 @@ function Students() {
           style={{ width: "100%" }}
         />
       </div>
-      <AddStudentModal show={show} handleClose={handleClose} />
+      <AddStudentModal show={showAdd} handleClose={() => setShowAdd(false)} />
+      <EditStudentModal 
+        show={showEdit} 
+        handleClose={() => {
+          setShowEdit(false);
+          setSelectedStudent(null);
+        }} 
+        student={selectedStudent}
+      />
     </>
   );
 }

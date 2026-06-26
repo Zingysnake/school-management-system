@@ -9,40 +9,48 @@ import { useEffect, useState } from "react";
 
 import "../Components/students.css";
 import AddTeacherModal from "./addTeacherModal";
+import EditTeacherModal from "./editTeacherModal";
 
 DataTable.use(DT);
-function Teachers() {
-  //Modal Variables
-  const [show, setShow] = useState(false);
-  const handleClose = () => setShow(false);
-  const handleShow = () => setShow(true);
 
-  //Student Slice
+function Teachers() {
+  const [showAdd, setShowAdd] = useState(false);
+  const [showEdit, setShowEdit] = useState(false);
+  const [selectedTeacher, setSelectedTeacher] = useState(null);
+
   const dispatch = useDispatch();
   const { teachers } = useSelector((state) => state.teachers);
+
   useEffect(() => {
     dispatch(fetchTeachers());
   }, [dispatch]);
 
   window.handleDeleteTeacher = (id) => {
-      Swal.fire({
-        title: `Do you want to delete this teacher ?`,
-        icon: "warning",
-        showCancelButton: true,
-        confirmButtonText: "Delete",
-        cancelButtonText: "Cancel",
-      }).then(async (result) => {
-        if (result.isConfirmed) {
-          dispatch(deleteTeacher(id));
-          Swal.fire("Deleted!", `the teacher has been deleted.`, "success");
-          dispatch(fetchTeachers());
-        } else if (result.dismiss === Swal.DismissReason.cancel) {
-          Swal.fire("Cancelled", "Your teacher is safe ", "info");
-        }
-      });
-    };
+    Swal.fire({
+      title: `Do you want to delete this teacher ?`,
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonText: "Delete",
+      cancelButtonText: "Cancel",
+    }).then(async (result) => {
+      if (result.isConfirmed) {
+        dispatch(deleteTeacher(id));
+        Swal.fire("Deleted!", `the teacher has been deleted.`, "success");
+        dispatch(fetchTeachers());
+      } else if (result.dismiss === Swal.DismissReason.cancel) {
+        Swal.fire("Cancelled", "Your teacher is safe ", "info");
+      }
+    });
+  };
 
-  //Datatable
+  window.handleEditTeacher = (id) => {
+    const teacher = teachers.find((t) => t.id === id);
+    if (teacher) {
+      setSelectedTeacher(teacher);
+      setShowEdit(true);
+    }
+  };
+
   const tableOptions = {
     lengthMenu: [5, 10, 15, 20],
   };
@@ -76,10 +84,11 @@ function Teachers() {
       },
     },
   ];
+
   return (
     <>
       <h1 className="m-3">Teachers Management</h1>
-      <ActionButton title="Add Teacher" onClick={handleShow} />
+      <ActionButton title="Add Teacher" onClick={() => setShowAdd(true)} />
       <div className="students-table">
         <DataTable
           data={teachers}
@@ -89,7 +98,15 @@ function Teachers() {
           style={{ width: "100%" }}
         />
       </div>
-      <AddTeacherModal show={show} handleClose={handleClose} />
+      <AddTeacherModal show={showAdd} handleClose={() => setShowAdd(false)} />
+      <EditTeacherModal 
+        show={showEdit} 
+        handleClose={() => {
+          setShowEdit(false);
+          setSelectedTeacher(null);
+        }} 
+        teacher={selectedTeacher}
+      />
     </>
   );
 }

@@ -481,30 +481,31 @@
   ],
   "attendance": [
     {
-      "date": "6/21/2026",
+      "date": "6/25/2026",
       "records": {
         "ST015": "Present",
-        "ST009": "Present",
+        "ST009": "Absent",
         "ST007": "Present",
         "ST008": "Present",
         "ST011": "Present",
-        "ST014": "Absent",
+        "ST014": "Late",
         "ST005": "Present",
-        "ST019": "Late",
+        "ST019": "Present",
         "ST010": "Present",
         "ST018": "Present",
-        "ST003": "Late",
+        "ST003": "Absent",
         "ST013": "Absent",
-        "ST016": "Absent",
-        "ST006": "Present",
+        "ST016": "Late",
+        "ST006": "Late",
+        "X_zb9lFqb_o": "Late",
         "ST001": "Present",
-        "ST020": "Late",
-        "ST004": "Late",
-        "ST017": "Late",
+        "ST020": "Present",
+        "ST004": "Present",
+        "ST017": "Present",
         "ST002": "Present",
-        "ST012": "Present"
+        "ST012": "Late"
       },
-      "id": "mj8KOEA_sl8"
+      "id": "VeWYvJrMwn8"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

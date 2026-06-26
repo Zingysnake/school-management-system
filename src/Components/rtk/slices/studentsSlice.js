@@ -35,6 +35,19 @@ export const deleteStudent = createAsyncThunk(
     return studentId;
   },
 );
+
+export const editStudent = createAsyncThunk(
+  "students/editStudent",
+  async (studentData) => {
+    const res = await fetch(`http://localhost:8000/students/${studentData.id}`, {
+      method: "PATCH", 
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(studentData),
+    });
+    const data = await res.json();
+    return data;
+  }
+);
 const studentsSlice = createSlice({
   name: "students",
   initialState: {
