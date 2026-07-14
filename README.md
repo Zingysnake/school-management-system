@@ -74,17 +74,6 @@ The application uses Redux Toolkit slices:
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots of:
-- Dashboard
-- Students page
-- Teachers page
-- Fees module
-- Reports page
-
----
-
 ## 🔮 Future Improvements
 
 - Real backend with Node.js & MongoDB
